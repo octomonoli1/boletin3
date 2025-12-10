@@ -239,6 +239,19 @@
       <button (click)="muestraAlumnosMayusculayA()">Ejercicio 4 (Filtra alumnos)</button>
       <button (click)="mediaDatos()">Ejercicio 5 (Calcula media)</button>
       <button (click)="aplicaPorcentaje([100,50, 75, 90, 160], 20)">Ejercicio 6 (Aplica porcentajes)</button>
+      <br>
+      <h2>Ejercicio 7</h2>
+      <p>Notas alumnos = {{this.notasByAlumnos()}}</p>
+      <ol type="a">
+        <li>Calcula la moda de notas de entre todos los estudiantes </li>
+        <li>Calcula la nota media de entre todos los estudiantes</li>
+        <li>Calcula la nota media de entre todos los estudiantes teniendo en cuenta solo 
+        los aprobados</li>
+        <li>Calcula la mayor nota de los alumnos nacidos anteriores al año 2.000</li>
+      </ol>
+      Opción: <input type="text" [(ngModel)]="opt" />
+      <button (click)="mostrarEstadisticas()">Mostrar opción</button>
+      <p>Resultado: {{this.mensaje}}</p>
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
     <div class="right-side">
